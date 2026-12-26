@@ -1,20 +1,20 @@
 class Hapsland < Formula
   desc "Runtime-neutral code review integration for coding agents"
   homepage "https://github.com/dearlordylord/hapsland-releases"
-  version "0.1.7"
+  version "0.1.8"
   depends_on arch: :arm64
 
   on_macos do
     on_arm do
-      url "https://github.com/dearlordylord/hapsland-releases/releases/download/v0.1.7/hapsland-0.1.7-darwin-arm64.tar.gz"
-      sha256 "96c3bfa608961ab953ccfb8ce81d62761a192adda36cf832fe722520a5e4bf8e"
+      url "https://github.com/dearlordylord/hapsland-releases/releases/download/v0.1.8/hapsland-0.1.8-darwin-arm64.tar.gz"
+      sha256 "ca67104167274f3c628cd46b992e83ef626942bd39efccc9b92c4be33767d054"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dearlordylord/hapsland-releases/releases/download/v0.1.7/hapsland-0.1.7-linux-arm64.tar.gz"
-      sha256 "8bad7f64294028976f9ee51fcc7932f22c31d81536215fb14e67fa3ba771be82"
+      url "https://github.com/dearlordylord/hapsland-releases/releases/download/v0.1.8/hapsland-0.1.8-linux-arm64.tar.gz"
+      sha256 "93f04998839073ad4afc7d861f982585ef1fef50ec8bbbaf875ad157e13b7686"
     end
   end
 
